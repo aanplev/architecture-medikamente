@@ -1,0 +1,159 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.7" pages="5">
+  <diagram name="ASIS-Registration" id="0">
+    <mxGraphModel dx="1454" dy="863" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Пациент" vertex="1">
+          <mxGeometry height="70" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="Регистрация на ресепшене" vertex="1">
+          <mxGeometry height="70" width="220" x="280" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Журнал записей (Excel)" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="Получение расписания" vertex="1">
+          <mxGeometry height="70" width="220" x="760" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Врач" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="2" style="endArrow=block;html=1;" target="3" value="PII">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="3" style="endArrow=block;html=1;" target="4" value="запись PII">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="4" style="endArrow=block;html=1;" target="5" value="чтение PII">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="5" style="endArrow=block;html=1;" target="6" value="расписание">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="ASIS-Visit" id="1">
+    <mxGraphModel dx="1018" dy="604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Врач" vertex="1">
+          <mxGeometry height="70" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="Открытие медкарты" vertex="1">
+          <mxGeometry height="70" width="220" x="280" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Файловая шара" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="Запись диагноза" vertex="1">
+          <mxGeometry height="70" width="220" x="760" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="2" style="endArrow=block;html=1;" target="3" value="запрос MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="3" style="endArrow=block;html=1;" target="4" value="чтение MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="5" style="endArrow=block;html=1;" target="4" value="запись MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="ASIS-Lab" id="2">
+    <mxGraphModel dx="1018" dy="604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Врач" vertex="1">
+          <mxGeometry height="70" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="Направление" vertex="1">
+          <mxGeometry height="70" width="220" x="280" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Лаборатория" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="PDF результат" vertex="1">
+          <mxGeometry height="70" width="220" x="760" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Файловая шара" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="2" style="endArrow=block;html=1;" target="3" value="MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="3" style="endArrow=block;html=1;" target="4" value="данные">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="4" style="endArrow=block;html=1;" target="5" value="результаты">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="5" style="endArrow=block;html=1;" target="6" value="запись MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="ASIS-Payment" id="3">
+    <mxGraphModel dx="1018" dy="604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Пациент" vertex="1">
+          <mxGeometry height="70" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="Кассир" vertex="1">
+          <mxGeometry height="70" width="220" x="280" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="ККМ" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="1С" vertex="1">
+          <mxGeometry height="70" width="220" x="760" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Excel дубли" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="2" style="endArrow=block;html=1;" target="3" value="FIN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="3" style="endArrow=block;html=1;" target="4" value="платеж">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="4" style="endArrow=block;html=1;" target="5" value="операция">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="5" style="endArrow=block;html=1;" target="6" value="копия">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="ASIS-BI" id="4">
+    <mxGraphModel dx="1018" dy="604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Файловая шара" vertex="1">
+          <mxGeometry height="70" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="Аналитик" vertex="1">
+          <mxGeometry height="70" width="220" x="280" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="Jupyter" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="2" style="endArrow=block;html=1;" target="3" value="PII">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="3" style="endArrow=block;html=1;" target="4" value="обработка">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
