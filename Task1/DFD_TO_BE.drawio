@@ -1,0 +1,198 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.7" pages="5">
+  <diagram name="TOBE-Registration" id="0">
+    <mxGraphModel dx="2036" dy="1208" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Пациент" vertex="1">
+          <mxGeometry height="70" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Ввод данных пациента" vertex="1">
+          <mxGeometry height="70" width="220" x="290" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Проверка доступа" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Создание записи" vertex="1">
+          <mxGeometry height="70" width="220" x="770" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffe6cc;" value="БД пациентов" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Получение расписания" vertex="1">
+          <mxGeometry height="70" width="220" x="1250" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Врач" vertex="1">
+          <mxGeometry height="70" width="220" x="1480" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="2" style="endArrow=block;html=1;" target="3" value="PII">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="3" style="endArrow=block;html=1;" target="4" value="учётные данные">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="4" style="endArrow=block;html=1;" target="5" value="доступ разрешён">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="5" style="endArrow=block;html=1;" target="6" value="запись PII">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" edge="1" parent="1" source="6" style="endArrow=block;html=1;" target="7" value="чтение PII">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25" edge="1" parent="1" source="7" style="endArrow=block;html=1;" target="8" value="расписание">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="TOBE-Visit" id="1">
+    <mxGraphModel dx="1454" dy="863" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Врач" vertex="1">
+          <mxGeometry height="70" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Запрос медкарты" vertex="1">
+          <mxGeometry height="70" width="220" x="290" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Проверка прав" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffe6cc;" value="Медицинская БД" vertex="1">
+          <mxGeometry height="70" width="220" x="770" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Обновление медкарты" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="2" style="endArrow=block;html=1;" target="3" value="запрос MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="3" style="endArrow=block;html=1;" target="4" value="роль">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="4" style="endArrow=block;html=1;" target="5" value="чтение MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="5" style="endArrow=block;html=1;" target="6" value="данные MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" edge="1" parent="1" source="6" style="endArrow=block;html=1;" target="5" value="запись MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="TOBE-Lab" id="2">
+    <mxGraphModel dx="2036" dy="1208" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Врач" vertex="1">
+          <mxGeometry height="70" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Формирование направления" vertex="1">
+          <mxGeometry height="70" width="220" x="280" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Отправка в лабораторию" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Лаборатория" vertex="1">
+          <mxGeometry height="70" width="220" x="760" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Приём результатов" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffe6cc;" value="Медицинская БД" vertex="1">
+          <mxGeometry height="70" width="220" x="1250" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="2" style="endArrow=block;html=1;" target="3" value="направление MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="3" style="endArrow=block;html=1;" target="4" value="миним данные">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="4" style="endArrow=block;html=1;" target="5" value="запрос">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="5" style="endArrow=block;html=1;" target="6" value="результаты MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" edge="1" parent="1" source="6" style="endArrow=block;html=1;" target="7" value="запись MED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="TOBE-Payment" id="3">
+    <mxGraphModel dx="1018" dy="604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Пациент" vertex="1">
+          <mxGeometry height="70" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Инициация платежа" vertex="1">
+          <mxGeometry height="70" width="220" x="280" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Обработка платежа" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffe6cc;" value="Финансовая БД" vertex="1">
+          <mxGeometry height="70" width="220" x="770" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Бухгалтерия" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="2" style="endArrow=block;html=1;" target="3" value="FIN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="3" style="endArrow=block;html=1;" target="4" value="обезличенные">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="4" style="endArrow=block;html=1;" target="5" value="запись FIN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="5" style="endArrow=block;html=1;" target="6" value="операция">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="TOBE-BI" id="4">
+    <mxGraphModel dx="2036" dy="1208" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffe6cc;" value="Операционная БД" vertex="1">
+          <mxGeometry height="70" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Выгрузка данных" vertex="1">
+          <mxGeometry height="70" width="220" x="280" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Обезличивание" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffe6cc;" value="DWH" vertex="1">
+          <mxGeometry height="70" width="220" x="760" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="Аналитик" vertex="1">
+          <mxGeometry height="70" width="220" x="1000" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="2" style="endArrow=block;html=1;" target="3" value="данные">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="3" style="endArrow=block;html=1;" target="4" value="PII">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="4" style="endArrow=block;html=1;" target="5" value="анонимные">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="5" style="endArrow=block;html=1;" target="6" value="доступ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
